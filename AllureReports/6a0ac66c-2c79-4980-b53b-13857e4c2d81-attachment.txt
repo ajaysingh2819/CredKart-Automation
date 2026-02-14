@@ -1,0 +1,26 @@
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:32 Testcase verify login has started
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:35 opening browser and gettinghttps://automation.credence.in/login
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:36 opened login page and entering email
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:38 enter password
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:40 clicking login button
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:42 verifying menu button 
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:44 clicking menu button
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:46 clicking logout button
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:32 Testcase verify login has started
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:35 opening browser and gettinghttps://automation.credence.in/login
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:36 opened login page and entering email
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:38 enter password
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:40 clicking login button
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:42 verifying menu button 
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:32 Testcase verify login has started
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:35 opening browser and gettinghttps://automation.credence.in/login
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:36 opened login page and entering email
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:38 enter password
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:40 clicking login button
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:42 verifying menu button 
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:32 Testcase verify login has started
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:35 opening browser and gettinghttps://automation.credence.in/login
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:36 opened login page and entering email
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:38 enter password
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:40 clicking login button
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:42 verifying menu button

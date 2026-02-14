@@ -1,0 +1,352 @@
+2026-02-06 17:33:31,113 - root - INFO - Testcase verify login has started
+2026-02-06 17:33:34,187 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 17:33:34,188 - root - INFO - opened login page and entering email
+2026-02-06 17:33:34,615 - root - INFO - enter password
+2026-02-06 17:33:34,796 - root - INFO - clicking login button
+2026-02-06 17:33:37,564 - root - INFO - clicking menu button
+2026-02-06 17:33:37,721 - root - INFO - clicking logout button
+2026-02-06 17:33:38,497 - root - INFO - verifying menu button 
+2026-02-06 17:34:49,251 - root - INFO - Testcase verify login has started
+2026-02-06 17:34:51,289 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 17:34:51,291 - root - INFO - opened login page and entering email
+2026-02-06 17:34:51,475 - root - INFO - enter password
+2026-02-06 17:34:51,656 - root - INFO - clicking login button
+2026-02-06 17:34:53,458 - root - INFO - clicking menu button
+2026-02-06 17:34:53,731 - root - INFO - clicking logout button
+2026-02-06 17:34:54,661 - root - INFO - verifying menu button 
+2026-02-06 18:03:27,731 - root - INFO - Testcase verify login has started
+2026-02-06 18:03:30,778 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:03:30,778 - root - INFO - opened login page and entering email
+2026-02-06 18:03:31,009 - root - INFO - enter password
+2026-02-06 18:03:31,219 - root - INFO - clicking login button
+2026-02-06 18:03:40,522 - root - INFO - clicking menu button
+2026-02-06 18:03:40,657 - root - INFO - clicking logout button
+2026-02-06 18:03:41,657 - root - INFO - verifying menu button 
+2026-02-06 18:03:46,726 - root - INFO - Testcase verify login has started
+2026-02-06 18:03:56,238 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:03:56,239 - root - INFO - opened login page and entering email
+2026-02-06 18:03:56,412 - root - INFO - enter password
+2026-02-06 18:03:56,536 - root - INFO - clicking login button
+2026-02-06 18:03:57,156 - root - INFO - clicking menu button
+2026-02-06 18:07:22,669 - root - INFO - Testcase verify login has started
+2026-02-06 18:07:23,714 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:07:23,715 - root - INFO - opened login page and entering email
+2026-02-06 18:07:24,083 - root - INFO - enter password
+2026-02-06 18:07:24,262 - root - INFO - clicking login button
+2026-02-06 18:07:24,263 - root - INFO - verifying menu button 
+2026-02-06 18:07:32,112 - root - INFO - clicking menu button
+2026-02-06 18:07:32,262 - root - INFO - clicking logout button
+2026-02-06 18:07:32,941 - root - INFO - Testcase verify login has started
+2026-02-06 18:07:33,191 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:07:33,191 - root - INFO - opened login page and entering email
+2026-02-06 18:07:33,341 - root - INFO - enter password
+2026-02-06 18:07:33,467 - root - INFO - clicking login button
+2026-02-06 18:07:33,468 - root - INFO - verifying menu button 
+2026-02-06 18:07:39,070 - root - INFO - clicking menu button
+2026-02-06 18:12:24,225 - root - INFO - Testcase verify login has started
+2026-02-06 18:12:25,280 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:12:25,280 - root - INFO - opened login page and entering email
+2026-02-06 18:12:25,626 - root - INFO - enter password
+2026-02-06 18:12:25,787 - root - INFO - clicking login button
+2026-02-06 18:12:31,006 - root - INFO - verifying menu button 
+2026-02-06 18:12:31,392 - root - INFO - clicking menu button
+2026-02-06 18:12:31,538 - root - INFO - clicking logout button
+2026-02-06 18:12:50,041 - root - INFO - Testcase verify login has started
+2026-02-06 18:12:51,459 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:12:51,460 - root - INFO - opened login page and entering email
+2026-02-06 18:12:51,646 - root - INFO - enter password
+2026-02-06 18:12:51,851 - root - INFO - clicking login button
+2026-02-06 18:12:53,290 - root - INFO - verifying menu button 
+2026-02-06 18:12:53,356 - root - INFO - clicking menu button
+2026-02-06 18:12:53,495 - root - INFO - clicking logout button
+2026-02-06 18:12:53,840 - root - INFO - Testcase verify login has started
+2026-02-06 18:12:54,448 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:12:54,449 - root - INFO - opened login page and entering email
+2026-02-06 18:12:54,645 - root - INFO - enter password
+2026-02-06 18:12:54,779 - root - INFO - clicking login button
+2026-02-06 18:12:55,230 - root - INFO - verifying menu button 
+2026-02-06 18:13:00,237 - root - INFO - clicking menu button
+2026-02-06 18:15:02,297 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:15:02,331 - root - INFO - Testcase verify login has started
+2026-02-06 18:15:02,331 - root - INFO - opened login page and entering email
+2026-02-06 18:15:02,584 - root - INFO - enter password
+2026-02-06 18:15:02,731 - root - INFO - clicking login button
+2026-02-06 18:15:07,667 - root - INFO - verifying menu button 
+2026-02-06 18:15:07,722 - root - INFO - clicking menu button
+2026-02-06 18:15:07,860 - root - INFO - clicking logout button
+2026-02-06 18:15:08,751 - root - INFO - Testcase verify login has started
+2026-02-06 18:15:08,752 - root - INFO - opened login page and entering email
+2026-02-06 18:16:56,547 - root - INFO - Testcase verify login has started
+2026-02-06 18:16:58,051 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:16:58,052 - root - INFO - opened login page and entering email
+2026-02-06 18:16:58,232 - root - INFO - enter password
+2026-02-06 18:16:58,416 - root - INFO - clicking login button
+2026-02-06 18:17:00,612 - root - INFO - verifying menu button 
+2026-02-06 18:17:00,669 - root - INFO - clicking menu button
+2026-02-06 18:17:00,795 - root - INFO - clicking logout button
+2026-02-06 18:17:01,746 - root - INFO - Testcase verify login has started
+2026-02-06 18:17:01,986 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:17:01,987 - root - INFO - opened login page and entering email
+2026-02-06 18:17:02,144 - root - INFO - enter password
+2026-02-06 18:17:02,272 - root - INFO - clicking login button
+2026-02-06 18:17:03,118 - root - INFO - verifying menu button 
+2026-02-06 18:17:08,150 - root - INFO - clicking menu button
+2026-02-06 18:22:05,182 - root - INFO - Testcase verify login has started
+2026-02-06 18:22:05,926 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:22:05,927 - root - INFO - opened login page and entering email
+2026-02-06 18:22:06,292 - root - INFO - enter password
+2026-02-06 18:22:06,508 - root - INFO - clicking login button
+2026-02-06 18:22:10,142 - root - INFO - verifying menu button 
+2026-02-06 18:22:10,201 - root - INFO - clicking menu button
+2026-02-06 18:22:10,373 - root - INFO - clicking logout button
+2026-02-06 18:22:11,157 - root - INFO - Testcase verify login has started
+2026-02-06 18:22:11,373 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:22:11,374 - root - INFO - opened login page and entering email
+2026-02-06 18:22:11,547 - root - INFO - enter password
+2026-02-06 18:22:11,706 - root - INFO - clicking login button
+2026-02-06 18:22:12,253 - root - INFO - verifying menu button 
+2026-02-06 18:22:17,311 - root - INFO - clicking menu button
+2026-02-06 18:24:52,352 - root - INFO - Testcase verify login has started
+2026-02-06 18:24:52,353 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:24:52,354 - root - INFO - opened login page and entering email
+2026-02-06 18:24:52,725 - root - INFO - enter password
+2026-02-06 18:24:52,894 - root - INFO - clicking login button
+2026-02-06 18:24:57,785 - root - INFO - verifying menu button 
+2026-02-06 18:24:57,842 - root - INFO - clicking menu button
+2026-02-06 18:24:58,005 - root - INFO - clicking logout button
+2026-02-06 18:24:59,784 - root - INFO - Testcase verify login has started
+2026-02-06 18:24:59,785 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:24:59,785 - root - INFO - opened login page and entering email
+2026-02-06 18:24:59,972 - root - INFO - enter password
+2026-02-06 18:25:00,134 - root - INFO - clicking login button
+2026-02-06 18:25:01,186 - root - INFO - verifying menu button 
+2026-02-06 18:25:06,258 - root - INFO - clicking menu button
+2026-02-06 18:25:37,158 - root - INFO - Testcase verify login has started
+2026-02-06 18:25:37,158 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:25:37,159 - root - INFO - opened login page and entering email
+2026-02-06 18:25:37,425 - root - INFO - enter password
+2026-02-06 18:25:37,596 - root - INFO - clicking login button
+2026-02-06 18:25:41,952 - root - INFO - verifying menu button 
+2026-02-06 18:25:42,019 - root - INFO - clicking menu button
+2026-02-06 18:25:42,158 - root - INFO - clicking logout button
+2026-02-06 18:25:44,376 - root - INFO - Testcase verify login has started
+2026-02-06 18:25:44,377 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:25:44,377 - root - INFO - opened login page and entering email
+2026-02-06 18:25:44,504 - root - INFO - enter password
+2026-02-06 18:25:44,611 - root - INFO - clicking login button
+2026-02-06 18:25:44,723 - root - INFO - verifying menu button 
+2026-02-06 18:25:49,773 - root - INFO - clicking menu button
+2026-02-06 18:26:04,616 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=50457): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/6dea984f9ea4c5909111b04a8026636f
+2026-02-06 18:26:08,684 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=50457): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/6dea984f9ea4c5909111b04a8026636f
+2026-02-06 18:26:12,766 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=50457): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/6dea984f9ea4c5909111b04a8026636f
+2026-02-06 18:32:12,833 - root - INFO - Testcase verify login has started
+2026-02-06 18:32:12,834 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:32:12,834 - root - INFO - opened login page and entering email
+2026-02-06 18:32:13,213 - root - INFO - enter password
+2026-02-06 18:32:13,355 - root - INFO - clicking login button
+2026-02-06 18:32:15,612 - root - INFO - verifying menu button 
+2026-02-06 18:32:15,672 - root - INFO - clicking menu button
+2026-02-06 18:32:15,822 - root - INFO - clicking logout button
+2026-02-06 18:32:17,085 - root - INFO - Testcase verify login has started
+2026-02-06 18:32:17,085 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:32:17,085 - root - INFO - opened login page and entering email
+2026-02-06 18:32:17,187 - root - INFO - enter password
+2026-02-06 18:32:17,318 - root - INFO - clicking login button
+2026-02-06 18:32:17,473 - root - INFO - verifying menu button 
+2026-02-06 18:32:30,041 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62528): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/75aa9ac37526dddda9b6c2c4fd946822/url
+2026-02-06 18:32:34,102 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62528): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/75aa9ac37526dddda9b6c2c4fd946822/url
+2026-02-06 18:32:38,159 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62528): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/75aa9ac37526dddda9b6c2c4fd946822/url
+2026-02-06 18:32:47,294 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62528): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/75aa9ac37526dddda9b6c2c4fd946822
+2026-02-06 18:32:51,390 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62528): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/75aa9ac37526dddda9b6c2c4fd946822
+2026-02-06 18:32:55,467 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62528): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/75aa9ac37526dddda9b6c2c4fd946822
+2026-02-06 18:33:14,320 - root - INFO - Testcase verify login has started
+2026-02-06 18:33:14,321 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:33:14,321 - root - INFO - opened login page and entering email
+2026-02-06 18:33:14,567 - root - INFO - enter password
+2026-02-06 18:33:14,770 - root - INFO - clicking login button
+2026-02-06 18:33:19,649 - root - INFO - verifying menu button 
+2026-02-06 18:33:19,682 - root - INFO - clicking menu button
+2026-02-06 18:33:19,846 - root - INFO - clicking logout button
+2026-02-06 18:33:21,427 - root - INFO - Testcase verify login has started
+2026-02-06 18:33:21,427 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:33:21,427 - root - INFO - opened login page and entering email
+2026-02-06 18:33:21,509 - root - INFO - enter password
+2026-02-06 18:33:21,568 - root - INFO - clicking login button
+2026-02-06 18:33:22,718 - root - INFO - verifying menu button 
+2026-02-06 18:33:28,496 - root - INFO - Testcase verify login has started
+2026-02-06 18:33:28,496 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:33:28,496 - root - INFO - opened login page and entering email
+2026-02-06 18:33:28,570 - root - INFO - enter password
+2026-02-06 18:33:28,673 - root - INFO - clicking login button
+2026-02-06 18:33:28,747 - root - INFO - verifying menu button 
+2026-02-06 18:33:34,030 - root - INFO - Testcase verify login has started
+2026-02-06 18:33:34,030 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-06 18:33:34,030 - root - INFO - opened login page and entering email
+2026-02-06 18:33:34,095 - root - INFO - enter password
+2026-02-06 18:33:34,179 - root - INFO - clicking login button
+2026-02-06 18:33:34,245 - root - INFO - verifying menu button 
+2026-02-09 14:58:54,388 - root - INFO - Testcase verify login has started
+2026-02-09 14:58:54,390 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-09 14:58:54,390 - root - INFO - opened login page and entering email
+2026-02-09 14:58:54,654 - root - INFO - enter password
+2026-02-09 14:58:54,852 - root - INFO - clicking login button
+2026-02-09 14:58:58,390 - root - INFO - verifying menu button 
+2026-02-09 14:58:58,638 - root - INFO - clicking menu button
+2026-02-09 14:58:58,775 - root - INFO - clicking logout button
+2026-02-09 14:59:13,859 - root - INFO - Testcase verify login has started
+2026-02-09 14:59:13,860 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-09 14:59:13,860 - root - INFO - opened login page and entering email
+2026-02-09 14:59:14,354 - root - INFO - enter password
+2026-02-09 14:59:14,781 - root - INFO - clicking login button
+2026-02-09 14:59:16,886 - root - INFO - verifying menu button 
+2026-02-09 14:59:16,948 - root - INFO - clicking menu button
+2026-02-09 14:59:17,122 - root - INFO - clicking logout button
+2026-02-09 15:00:23,953 - root - INFO - Testcase verify login has started
+2026-02-09 15:00:23,954 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-09 15:00:23,954 - root - INFO - opened login page and entering email
+2026-02-09 15:00:24,199 - root - INFO - enter password
+2026-02-09 15:00:24,426 - root - INFO - clicking login button
+2026-02-09 15:00:25,898 - root - INFO - verifying menu button 
+2026-02-09 15:00:25,987 - root - INFO - clicking menu button
+2026-02-09 15:00:26,335 - root - INFO - clicking logout button
+2026-02-09 15:00:49,503 - root - INFO - Testcase verify login has started
+2026-02-09 15:00:49,504 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-09 15:00:49,504 - root - INFO - opened login page and entering email
+2026-02-09 15:00:49,730 - root - INFO - enter password
+2026-02-09 15:00:49,994 - root - INFO - clicking login button
+2026-02-09 15:00:51,980 - root - INFO - verifying menu button 
+2026-02-09 15:00:52,046 - root - INFO - clicking menu button
+2026-02-09 15:00:52,215 - root - INFO - clicking logout button
+2026-02-09 15:00:55,558 - root - INFO - Testcase verify login has started
+2026-02-09 15:00:55,558 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-09 15:00:55,559 - root - INFO - opened login page and entering email
+2026-02-09 15:00:55,731 - root - INFO - enter password
+2026-02-09 15:00:55,943 - root - INFO - clicking login button
+2026-02-09 15:00:57,092 - root - INFO - verifying menu button 
+2026-02-09 15:01:02,675 - root - INFO - Testcase verify login has started
+2026-02-09 15:01:02,675 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-09 15:01:02,675 - root - INFO - opened login page and entering email
+2026-02-09 15:01:02,834 - root - INFO - enter password
+2026-02-09 15:01:03,004 - root - INFO - clicking login button
+2026-02-09 15:01:04,045 - root - INFO - verifying menu button 
+2026-02-09 15:01:09,561 - root - INFO - Testcase verify login has started
+2026-02-09 15:01:09,562 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-09 15:01:09,562 - root - INFO - opened login page and entering email
+2026-02-09 15:01:09,709 - root - INFO - enter password
+2026-02-09 15:01:09,894 - root - INFO - clicking login button
+2026-02-09 15:01:10,481 - root - INFO - verifying menu button 
+2026-02-09 15:05:14,888 - root - INFO - Testcase verify login has started
+2026-02-09 15:05:14,889 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-09 15:05:14,889 - root - INFO - opened login page and entering email
+2026-02-09 15:05:15,197 - root - INFO - enter password
+2026-02-09 15:05:15,355 - root - INFO - clicking login button
+2026-02-09 15:05:16,900 - root - INFO - verifying menu button 
+2026-02-09 15:05:16,960 - root - INFO - clicking menu button
+2026-02-09 15:05:17,104 - root - INFO - clicking logout button
+2026-02-09 15:05:20,236 - root - INFO - Testcase verify login has started
+2026-02-09 15:05:20,244 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-09 15:05:20,244 - root - INFO - opened login page and entering email
+2026-02-09 15:05:20,432 - root - INFO - enter password
+2026-02-09 15:05:20,582 - root - INFO - clicking login button
+2026-02-09 15:05:21,817 - root - INFO - verifying menu button 
+2026-02-09 15:05:27,278 - root - INFO - Testcase verify login has started
+2026-02-09 15:05:27,278 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-09 15:05:27,278 - root - INFO - opened login page and entering email
+2026-02-09 15:05:27,437 - root - INFO - enter password
+2026-02-09 15:05:27,618 - root - INFO - clicking login button
+2026-02-09 15:05:28,521 - root - INFO - verifying menu button 
+2026-02-09 15:05:33,912 - root - INFO - Testcase verify login has started
+2026-02-09 15:05:33,912 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-09 15:05:33,912 - root - INFO - opened login page and entering email
+2026-02-09 15:05:34,063 - root - INFO - enter password
+2026-02-09 15:05:34,228 - root - INFO - clicking login button
+2026-02-09 15:05:34,742 - root - INFO - verifying menu button 
+2026-02-09 15:11:17,129 - root - INFO - Testcase verify login has started
+2026-02-09 15:11:17,131 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-09 15:11:17,131 - root - INFO - opened login page and entering email
+2026-02-09 15:11:17,441 - root - INFO - enter password
+2026-02-09 15:11:17,614 - root - INFO - clicking login button
+2026-02-09 15:11:19,312 - root - INFO - verifying menu button 
+2026-02-09 15:11:19,384 - root - INFO - clicking menu button
+2026-02-09 15:11:19,558 - root - INFO - clicking logout button
+2026-02-09 15:11:23,144 - root - INFO - Testcase verify login has started
+2026-02-09 15:11:23,144 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-09 15:11:23,144 - root - INFO - opened login page and entering email
+2026-02-09 15:11:23,301 - root - INFO - enter password
+2026-02-09 15:11:23,565 - root - INFO - clicking login button
+2026-02-09 15:11:24,039 - root - INFO - verifying menu button 
+2026-02-09 15:11:29,435 - root - INFO - Testcase verify login has started
+2026-02-09 15:11:29,436 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-09 15:11:29,436 - root - INFO - opened login page and entering email
+2026-02-09 15:11:29,595 - root - INFO - enter password
+2026-02-09 15:11:29,758 - root - INFO - clicking login button
+2026-02-09 15:11:31,039 - root - INFO - verifying menu button 
+2026-02-09 15:11:36,481 - root - INFO - Testcase verify login has started
+2026-02-09 15:11:36,482 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-09 15:11:36,482 - root - INFO - opened login page and entering email
+2026-02-09 15:11:36,627 - root - INFO - enter password
+2026-02-09 15:11:36,801 - root - INFO - clicking login button
+2026-02-09 15:11:37,210 - root - INFO - verifying menu button 
+2026-02-09 15:21:57,952 - root - INFO - Testcase verify login has started
+2026-02-09 15:21:57,952 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-09 15:21:57,953 - root - INFO - opened login page and entering email
+2026-02-09 15:21:58,098 - root - INFO - enter password
+2026-02-09 15:21:58,198 - root - INFO - clicking login button
+2026-02-09 15:22:02,127 - root - INFO - verifying menu button 
+2026-02-09 15:22:02,157 - root - INFO - clicking menu button
+2026-02-09 15:22:02,219 - root - INFO - clicking logout button
+2026-02-09 15:22:04,545 - root - INFO - Testcase verify login has started
+2026-02-09 15:22:04,545 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-09 15:22:04,545 - root - INFO - opened login page and entering email
+2026-02-09 15:22:04,615 - root - INFO - enter password
+2026-02-09 15:22:04,672 - root - INFO - clicking login button
+2026-02-09 15:22:05,029 - root - INFO - verifying menu button 
+2026-02-09 15:22:10,318 - root - INFO - Testcase verify login has started
+2026-02-09 15:22:10,318 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-09 15:22:10,318 - root - INFO - opened login page and entering email
+2026-02-09 15:22:10,382 - root - INFO - enter password
+2026-02-09 15:22:10,463 - root - INFO - clicking login button
+2026-02-09 15:22:10,522 - root - INFO - verifying menu button 
+2026-02-09 15:22:15,818 - root - INFO - Testcase verify login has started
+2026-02-09 15:22:15,819 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-09 15:22:15,819 - root - INFO - opened login page and entering email
+2026-02-09 15:22:15,893 - root - INFO - enter password
+2026-02-09 15:22:15,972 - root - INFO - clicking login button
+2026-02-09 15:22:16,028 - root - INFO - verifying menu button 
+2026-02-14 16:51:33,315 - root - INFO - Testcase verify login has started
+2026-02-14 16:51:33,316 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-14 16:51:33,316 - root - INFO - opened login page and entering email
+2026-02-14 16:51:33,646 - root - INFO - enter password
+2026-02-14 16:51:33,806 - root - INFO - clicking login button
+2026-02-14 16:51:35,961 - root - INFO - verifying menu button 
+2026-02-14 16:51:36,329 - root - INFO - clicking menu button
+2026-02-14 16:51:36,458 - root - INFO - clicking logout button
+2026-02-14 16:51:39,843 - root - INFO - Testcase verify login has started
+2026-02-14 16:51:39,843 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-14 16:51:39,843 - root - INFO - opened login page and entering email
+2026-02-14 16:52:23,176 - root - INFO - Testcase verify login has started
+2026-02-14 16:52:23,177 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-14 16:52:23,177 - root - INFO - opened login page and entering email
+2026-02-14 16:52:23,292 - root - INFO - enter password
+2026-02-14 16:52:23,399 - root - INFO - clicking login button
+2026-02-14 16:52:29,896 - root - INFO - verifying menu button 
+2026-02-14 16:52:29,983 - root - INFO - clicking menu button
+2026-02-14 16:52:30,082 - root - INFO - clicking logout button
+2026-02-14 16:52:33,229 - root - INFO - Testcase verify login has started
+2026-02-14 16:52:33,229 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-14 16:52:33,229 - root - INFO - opened login page and entering email
+2026-02-14 16:52:33,286 - root - INFO - enter password
+2026-02-14 16:52:33,324 - root - INFO - clicking login button
+2026-02-14 16:52:33,834 - root - INFO - verifying menu button 
+2026-02-14 16:52:39,294 - root - INFO - Testcase verify login has started
+2026-02-14 16:52:39,295 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-14 16:52:39,295 - root - INFO - opened login page and entering email
+2026-02-14 16:52:39,341 - root - INFO - enter password
+2026-02-14 16:52:39,382 - root - INFO - clicking login button
+2026-02-14 16:52:39,981 - root - INFO - verifying menu button 
+2026-02-14 16:52:45,432 - root - INFO - Testcase verify login has started
+2026-02-14 16:52:45,432 - root - INFO - opening browser and gettinghttps://automation.credence.in/login
+2026-02-14 16:52:45,433 - root - INFO - opened login page and entering email
+2026-02-14 16:52:45,481 - root - INFO - enter password
+2026-02-14 16:52:45,521 - root - INFO - clicking login button
+2026-02-14 16:52:46,034 - root - INFO - verifying menu button 
